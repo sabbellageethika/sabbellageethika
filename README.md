@@ -3,6 +3,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0EA5E9&height=220&section=header&text=SABBELLA%20GEETHIKA&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
 
   <br>
+
   
 ![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
