@@ -1,0 +1,6 @@
+1. Create a GitHub repository named exactly: sabbellageethika (for profile README).
+2. Upload all files and folders from this directory to the repository root.
+3. Commit README.md. The animated banner is loaded from assets/geethika-banner.gif.
+4. Keep the assets folder path unchanged.
+
+The GIF animation is a moving neon horizontal line with floating sparkles. GitHub reliably displays animated GIFs in README files.
