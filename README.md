@@ -70,10 +70,12 @@ I'm passionate about programming, software development, and learning technologie
 ## 🚀 Featured Projects
 
 <p align="center">
-  <i>Exciting projects are currently in the works. Stay tuned!</i>
-  <br><br>
-  <img src="https://img.shields.io/badge/PROJECTS-UNDER%20DEVELOPMENT-orange?style=for-the-badge&logo=github&logoColor=white" />
+  <i>A collection of projects built through experimentation, engineering and continuous learning.</i>
 </p>
+
+| # | Project | Overview | Focus | Repository |
+|:---:|---|---|---|:---:|
+| 01 | **CleanSpot** |Smart Public Facility Cleanliness Monitoring System . |Java 21. Spring Boot. Public Facility Cleanliness Monitoring System  | [↗ Explore](https://github.com/sabbellageethika/CleanSpot )|
 
 ---
 
