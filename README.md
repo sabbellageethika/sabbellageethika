@@ -5,17 +5,11 @@
   <br>
  
 ![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
-
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Information+Technology+Student;Java+Developer;Spring+Boot+Enthusiast;Database+Management+Learner;Problem+Solver;Building+My+Technical+Skills"/>
-
   <br><br>
-
   <img src="https://komarev.com/ghpvc/?username=sabbellageethika&label=PROFILE%20VIEWS&style=for-the-badge&color=0EA5E9"/>
-
 </div>
-
 <br>
-
 ![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
 ## 👋 Hi, I'm Geethika!
