@@ -79,6 +79,15 @@ I'm passionate about programming, software development, and learning technologie
 
 ![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
+## 💼 Internships & Completions
+
+| Internship / Program | Domain | Duration | Status | Selection Post | Completion Post |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **AICTE–EduSkills Virtual Internship (Cohort 18)** | Celonis Process Mining | Aug 2026 – Oct 2026 | ✅ Completed | [![Selection](https://img.shields.io/badge/Selection-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/sabbella-geethika-873b18365_eduskills-aicte-cohort18-activity-7492488626426142720-AiNN) | [![Completion](https://img.shields.io/badge/Completion-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/sabbella-geethika-873b18365_aicte-eduskills-celonis-activity-7524025259499626496-hs7x) |
+
+
+![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
+
 ### 📊 Vital Statistics
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sabbellageethika&theme=radical)
