@@ -3,8 +3,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0EA5E9&height=220&section=header&text=SABBELLA%20GEETHIKA&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
 
   <br>
-
-  
+ 
 ![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Information+Technology+Student;Java+Developer;Spring+Boot+Enthusiast;Database+Management+Learner;Problem+Solver;Building+My+Technical+Skills"/>
