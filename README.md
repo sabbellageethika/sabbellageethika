@@ -12,6 +12,7 @@
 </div>
 <br>
 
+
 ![Animated Divider](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)
 
 ## 👋 Hi, I'm Geethika!
